@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ennead: Clever Sudoku</title>
+<meta name="description" content="A calm Daily Sudoku with a Coach that teaches. Six levels, Sudoku's history in Origins, no ads.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="seal.svg" type="image/svg+xml">
+<style>
+  .grid { --n: 9; display: grid; grid-template-columns: repeat(9, 1fr); width: min(100%, 360px); aspect-ratio: 1; margin: 28px 0 8px;
+          border: 2px solid var(--box); background: var(--paper); }
+  .grid div { display: grid; place-items: center; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+              font: 600 clamp(18px, 5vw, 24px)/1 "Fraunces", Georgia, serif; color: var(--ink); }
+  .grid div.w { font-style: italic; font-weight: 500; color: var(--pen); }
+  .grid div:nth-child(9n+3), .grid div:nth-child(9n+6) { border-right: 2px solid var(--box); }
+  .grid div:nth-child(n+19):nth-child(-n+27), .grid div:nth-child(n+46):nth-child(-n+54) { border-bottom: 2px solid var(--box); }
+  .stores { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 20px; }
+  .stores a { padding: 12px 18px; border-radius: 10px; background: var(--pen); color: var(--paper); text-decoration: none; font-weight: 500; }
+</style>
+</head>
+<body>
+<main>
+  <a class="top" href="./"><img class="mark" src="seal.svg" alt="" width="36" height="36"><span class="serif" style="font-size:22px">Ennead</span></a>
+  <h1>Sudoku, made with care.</h1>
+  <p class="muted">A fresh Daily every morning, from Gentle on Monday to Diabolical on Saturday. A Coach that shows you how to find the next move instead of handing it over. No ads, ever.</p>
+  <div class="grid" role="img" aria-label="A Sudoku grid with printed and handwritten digits" id="grid"></div>
+  <p class="muted" style="font-size:14px">Printed digits are the puzzle; the italic ones are yours.</p>
+  <div class="stores">
+    <a href="https://apps.apple.com/app/id6848204730">Download on the App Store</a>
+    <a href="https://play.google.com/store/apps/details?id=app.ennead.sudoku">Get it on Google Play</a>
+  </div>
+  <h2>What's inside</h2>
+  <p>Six levels graded by the hardest technique each puzzle needs, every puzzle with exactly one solution. Origins, a campaign through Sudoku's history from the Lo Shu square to 1979. Themes from Manuscript to Le Siècle, digits in five numeral systems, and full screen-reader support.</p>
+  <hr>
+  <footer><a href="privacy.html">Privacy</a> &nbsp; <a href="terms.html">Terms</a> &nbsp; <a href="support.html">Support</a></footer>
+</main>
+<script>
+  // The 2005 example puzzle, with a few digits "written in".
+  const g = "53..7....6..195....98....6.8...6...34..8.3..17...2...6.6....28....419..5....8..79";
+  const written = {2: "4", 12: "2", 20: "8", 30: "7"};
+  const box = document.getElementById("grid");
+  for (let i = 0; i < 81; i++) {
+    const d = document.createElement("div");
+    if (g[i] !== ".") d.textContent = g[i];
+    else if (written[i]) { d.textContent = written[i]; d.className = "w"; }
+    box.appendChild(d);
+  }
+</script>
+</body>
+</html>
