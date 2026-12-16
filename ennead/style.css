@@ -1,0 +1,29 @@
+/* Shared look for the Ennead pages: the app's Manuscript paper, navy print and pen blue. */
+:root {
+  --paper: #F2F4F6; --sheet: #E7EBEF; --ink: #1B2A41; --pen: #2E5E92; --pencil: #5F6B7C;
+  --rule: #CDD5DE; --box: #5E6E84; --seal: #C8442F;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #141B24; --sheet: #1B2430; --ink: #E6EBF2; --pen: #8DB7E6; --pencil: #98A4B4;
+    --rule: #2A3544; --box: #66778F; --seal: #E0674F;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 400 17px/1.6 "Instrument Sans", system-ui, sans-serif;
+}
+main { max-width: 680px; margin: 0 auto; padding: 32px 20px 72px; }
+h1, h2, .serif { font-family: "Fraunces", Georgia, serif; font-weight: 600; letter-spacing: -0.01em; }
+h1 { font-size: 40px; line-height: 1.1; margin: 8px 0 6px; }
+h2 { font-size: 22px; line-height: 1.3; margin: 40px 0 8px; }
+p, li { max-width: 64ch; }
+a { color: var(--pen); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--pen); outline-offset: 3px; border-radius: 2px; }
+.muted { color: var(--pencil); }
+.top { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+.mark { width: 36px; height: 36px; display: block; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 40px 0; }
+footer { color: var(--pencil); font-size: 14px; }
