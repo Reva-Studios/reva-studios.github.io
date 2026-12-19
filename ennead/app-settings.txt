@@ -1,0 +1,14 @@
+# Ennead remote settings. The app reads this a few times a day; nothing is sent back.
+# One "key = value" per line. Lines starting with # are ignored.
+#
+# latest:  newer than the player's version -> a quiet "A new version is ready" note on Home.
+# minimum: older than this -> the app asks for the update and nothing else. Use only for a
+#          version that is truly broken; players with the store's auto-update rarely see it.
+# off:     switch features off without a release. Any of: challenge, games, review, reminders, widget
+# message: optional text shown on the must-update screen (any language; keep it short).
+
+android.latest = 1.1.0
+android.minimum = 1.0.0
+ios.latest = 1.0.0
+ios.minimum = 1.0.0
+off =

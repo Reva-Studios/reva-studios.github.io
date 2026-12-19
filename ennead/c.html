@@ -34,7 +34,7 @@
   </div>
   <div class="actions">
     <a class="primary" id="open" href="#">Open the puzzle in Ennead</a>
-    <a class="secondary" id="play" href="https://play.google.com/store/apps/details?id=app.ennead.sudoku">Get Ennead on Google Play</a>
+    <a class="secondary" id="play" href="https://play.google.com/store/apps/details?id=app.ennead.sudoku&referrer=utm_source%3Dennead_challenge%26utm_medium%3Dweb%26utm_campaign%3Dchallenge">Get Ennead on Google Play</a>
     <a class="secondary" id="appstore" href="https://apps.apple.com/app/id6848204730">Get Ennead on the App Store</a>
   </div>
   <p class="note" id="note" style="margin-top:20px">Don't have the app yet? Install it, then come back to this page and tap the first button.</p>
@@ -76,7 +76,7 @@
     // Opens the app if it is installed, the Play Store if not.
     open.href = 'intent://challenge?p=' + encodeURIComponent(p) + '&t=' + t +
       '#Intent;scheme=ennead;package=app.ennead.sudoku;S.browser_fallback_url=' +
-      encodeURIComponent('https://play.google.com/store/apps/details?id=app.ennead.sudoku') + ';end';
+      encodeURIComponent('https://play.google.com/store/apps/details?id=app.ennead.sudoku&referrer=utm_source%3Dennead_challenge%26utm_medium%3Dweb%26utm_campaign%3Dchallenge') + ';end';
     document.getElementById('appstore').hidden = true;
   } else {
     open.href = deep;
