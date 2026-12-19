@@ -1,0 +1,6 @@
+{
+  "_notes": "Read by GoldCopy 1.0.1 and later at launch and at most every 6 hours (Updates.kt). Below 'minimum' the app asks for the update and can only export until it is installed; below 'latest' it offers the update once in the library. Raise 'latest' after each store release is live; raise 'minimum' only when an old version must stop working. 'message' (optional, under 400 characters) is shown with the offer. 'off' (top level for both phones, or inside a platform) switches a reviewed feature off without a release: ask, autoExport, pdfPassword, rating, receipts, redaction, reminders, smartNames. Once off, a feature returns only in a new app version. Offline, the last answer is trusted for 3 days.",
+  "android": { "minimum": "1.0.0", "latest": "1.0.0", "off": [] },
+  "ios": { "minimum": "1.0.0", "latest": "1.0.0", "store": "https://apps.apple.com/app/id6848730567", "off": [] },
+  "off": []
+}
