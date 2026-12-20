@@ -1,0 +1,6 @@
+{
+  "_notes": "Read by the app (src/state/updates.ts) about once every six hours while it is in use. Below 'minimum' the app asks for the update and cannot be used until it is installed; below 'latest' it offers the update once, in the worksheet menu. Raise 'latest' after each store release; raise 'minimum' only when an old version must stop working (a wrong answer it gives, a change in how purchases work). 'store' on iOS is the App Store link once the app is listed. 'message' (optional) replaces the update screen's words. 'off' turns worksheets off in every version below 'below' (or in every version, without it) while a wrong answer is being corrected: a worksheet can only be turned off this way, never on. Edit tools/site/app-version.json, then build and publish the site.",
+  "android": { "minimum": "1.0.0", "latest": "1.0.0" },
+  "ios": { "minimum": "1.0.0", "latest": "1.0.0" },
+  "off": []
+}
