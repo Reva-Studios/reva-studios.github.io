@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>A Versine worksheet</title>
+  <link rel="icon" href="../favicon.png" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <div class="wrap"><header><a class="brand" href="../"><img src="../icon.png" alt="" />Versine</a><nav><a href="../support.html">Support</a></nav></header></div>
+  <main class="doc">
+    <h1>Someone shared a worksheet with you</h1>
+    <p>The worksheet is in this page's address. Open it in the Versine app to see every line worked out, and to change any of them.</p>
+    <p><a id="open" class="btn primary" href="versine://w">Open in the Versine app</a></p>
+    <p class="note">The worksheet is read on your device. The part of the address that holds it is never sent to this website.</p>
+  </main>
+  <script>
+    // The app opens the same worksheet from versine://w#…, as its own copy.
+    document.getElementById("open").href = "versine://w" + location.hash;
+  </script>
+</body>
+</html>

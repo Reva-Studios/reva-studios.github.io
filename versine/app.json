@@ -1,0 +1,12 @@
+{
+  "ios": {
+    "latest": "1.0.0",
+    "minimum": "1.0.0",
+    "store": "https://apps.apple.com/app/versine-scientific-calculator/id0000000000"
+  },
+  "android": {
+    "latest": "1.0.0",
+    "minimum": "1.0.0",
+    "store": "https://play.google.com/store/apps/details?id=app.versine.scientificcalc"
+  }
+}
