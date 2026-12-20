@@ -3,9 +3,16 @@
 #
 # latest:  newer than the player's version -> a quiet "A new version is ready" note on Home.
 # minimum: older than this -> the app asks for the update and nothing else. Use only for a
-#          version that is truly broken; players with the store's auto-update rarely see it.
+#          version that is truly broken, and only once the fix has reached 100% of players in
+#          both stores (no staged or phased rollout still running): otherwise players are told
+#          to update to a version their store won't give them yet.
+# latest:  set it only once the release is at 100% too, for the same reason.
 # off:     switch features off without a release. Any of: challenge, games, review, reminders, widget
-# message: optional text shown on the must-update screen (any language; keep it short).
+# message: optional extra line on the must-update screen, under the translated text. Add
+#          message.hi, message.ar ... for other languages; "message" is the fallback.
+# Version numbers: up to four parts of up to six digits (1.1.2). Anything else is ignored.
+# An empty file, or one with none of these keys, is ignored: the app keeps the last good file.
+# To clear the switches, leave the keys and write "off =" with nothing after it.
 
 android.latest = 1.1.0
 android.minimum = 1.0.0
